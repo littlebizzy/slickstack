@@ -110,6 +110,8 @@ These ideas may be useful but should remain secondary to reliability.
 - improved server manifests describing versions, features, and important paths
 - better migration checks between supported Ubuntu LTS releases
 - more provider-neutral examples for backups, monitoring, and DNS
+- improve compatibility with alternative DNS, CDN, and reverse proxy providers to reduce dependence on Cloudflare
+- evaluate broader Certbot DNS validation support for wildcard certificates without introducing unnecessary dependencies or credential-management complexity
 - clearer support for agencies operating multiple independent SlickStack servers
 - carefully selected additions to staging safeguards and operational reporting
 
