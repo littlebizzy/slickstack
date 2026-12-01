@@ -111,6 +111,8 @@ These ideas may be useful but should remain secondary to reliability.
 - optional outbound alerts through administrator-selected services
 - improved server manifests describing versions, features, and important paths
 - better migration checks between supported Ubuntu LTS releases
+- evaluate reproducible one-click SlickStack server images for major KVM cloud providers
+- ensure prebuilt images remain consistent with the standard installer, contain no shared credentials, and avoid provider-specific dependencies or vendor lock-in
 - more provider-neutral examples for backups, monitoring, and DNS
 - improve compatibility with alternative DNS, CDN, and reverse proxy providers to reduce dependence on Cloudflare
 - evaluate broader Certbot DNS validation support for wildcard certificates without introducing unnecessary dependencies or credential-management complexity
