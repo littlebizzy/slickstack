@@ -133,6 +133,8 @@ Useful directions include:
 - warning about PHP worker exhaustion, database pressure, disk exhaustion, or stale maintenance mode
 - improving staging safeguards against customer email, payment, webhook, and indexing mistakes
 - documenting object-cache, page-cache, and background-job behavior for dynamic sites
+- improve the reliability, performance, and diagnostic capabilities of the managed WordPress object cache
+- evaluate safe object-cache controls within WP Admin without introducing conflicting configuration or privileged server access
 - keeping transactional email and external payment processing outside the server stack
 
 SlickStack should report infrastructure conditions without pretending to manage products, orders, taxes, subscriptions, refunds, fulfillment, or payment compliance.
