@@ -198,6 +198,10 @@ The following directions are outside the roadmap:
 
 Headless WordPress documentation may improve, but SlickStack will not become a frontend framework, Node.js host, or enterprise composable-commerce platform.
 
+Historical proposals to support alternative CMS platforms, including Craft CMS, OpenCart, PrestaShop, Ghost, Grav, Pico, and applications based on Laravel or Symfony, are no longer active roadmap objectives. SlickStack remains focused on WordPress rather than maintaining multiple application-specific configurations.
+
+Native support for flat-file CMS platforms, static site generators, and serverless application architectures is likewise outside the current scope.
+
 ## How roadmap items are evaluated
 
 A proposed change should answer these questions:
