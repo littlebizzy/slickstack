@@ -132,6 +132,8 @@ Useful directions include:
 - reporting unusually large Action Scheduler queues when WooCommerce or another plugin uses them
 - warning about PHP worker exhaustion, database pressure, disk exhaustion, or stale maintenance mode
 - improving staging safeguards against customer email, payment, webhook, and indexing mistakes
+- improve controls for temporarily pausing and resuming automatic staging synchronization without permanently changing scheduled maintenance settings
+- evaluate safe staging synchronization controls within WP Admin, including visible synchronization status and safeguards against accidental overwrites
 - documenting object-cache, page-cache, and background-job behavior for dynamic sites
 - improve the reliability, performance, and diagnostic capabilities of the managed WordPress object cache
 - evaluate safe object-cache controls within WP Admin without introducing conflicting configuration or privileged server access
