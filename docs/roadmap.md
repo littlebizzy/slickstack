@@ -174,6 +174,8 @@ The project should increasingly distinguish between:
 
 Broad compatibility is useful only when it does not hide obsolete or risky deployment choices. Documentation should make the preferred path obvious while allowing responsible migration from older servers.
 
+Ubuntu LTS and MySQL remain the primary supported operating system and database engine. Historical proposals to support Debian, Raspberry Pi OS (formerly Raspbian), MariaDB, and PostgreSQL remain deferred. These alternatives may be reconsidered if they offer substantial practical benefits without disproportionately increasing compatibility testing and maintenance requirements.
+
 ## Not planned
 
 The following directions are outside the roadmap:
