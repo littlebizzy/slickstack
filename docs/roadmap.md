@@ -45,6 +45,8 @@ The immediate focus is the reliability and clarity of the existing stack.
 - validate generated configuration before service reloads and restarts
 - improve post-operation checks for Nginx, PHP-FPM, MySQL, Memcached, cron, and WordPress
 - continue separating administrator policy from values that can be tuned safely from server resources
+- improve custom MU plugin installation by validating configured sources, package structure, and destination directories before replacing existing plugins
+- handle partially populated custom plugin configurations and disabled staging or development environments safely
 
 ### Documentation accuracy
 
