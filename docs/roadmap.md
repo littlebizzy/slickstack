@@ -150,6 +150,8 @@ Potential improvements include:
 - documented SSH-based inventory patterns
 - external monitoring and alert integrations
 - predictable backup naming and retention behavior
+- improve WP-CLI integration for routine WordPress administration, maintenance, and diagnostics
+- improve compatibility with external Git-based development, local development, and deployment tools without introducing mandatory dependencies
 
 SlickStack should integrate with third-party management tools rather than building a proprietary fleet dashboard.
 
@@ -175,6 +177,7 @@ The following directions are outside the roadmap:
 - multiple unrelated primary domains on one server
 - Shopify, Wix, or Squarespace-style site building
 - generic hosting for arbitrary application frameworks
+- native Composer integration or Composer-based WordPress installation and dependency management
 - Docker or Kubernetes orchestration
 - clustered Nginx, PHP-FPM, Memcached, or MySQL
 - automatic horizontal scaling or regional failover
