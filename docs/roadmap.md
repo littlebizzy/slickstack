@@ -40,6 +40,8 @@ The immediate focus is the reliability and clarity of the existing stack.
 
 - favor narrow component installers when a full `ss-install` is unnecessary
 - improve preflight validation before package, configuration, database, or filesystem changes
+- improve the first-run setup wizard with clearer configuration choices, input validation, and actionable explanations of installation requirements
+- evaluate additional setup wizard options only where they simplify common deployments without unnecessarily expanding the configuration surface
 - make destructive or disruptive side effects clearer before execution
 - preserve useful evidence during failures instead of immediately truncating logs or replacing state
 - validate generated configuration before service reloads and restarts
