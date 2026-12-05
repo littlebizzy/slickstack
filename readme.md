@@ -22,8 +22,8 @@ The current installer supports Ubuntu 18.04 through 24.04. Ubuntu 26.04 is not y
 
 The following installation steps assume that you've already spun up a [KVM cloud server](https://slickstack.io/hosting) on a supported Ubuntu LTS release, with at least 1GB+ RAM, and that you are logged in via SSH as `root`:
 
-```
-cd /tmp/ && wget -O ss slick.fyi/ss && bash ss
+```bash
+cd /tmp/ && wget -O ss https://slick.fyi/ss && bash ss
 ```
 
 After installation, you can manage your SlickStack server by running the bundled scripts located within the `/var/www/` directory using `sudo bash`, as needed. In most cases, however, there shouldn't be much hands-on management because SlickStack runs scheduled cron jobs that connect to this GitHub repo.
