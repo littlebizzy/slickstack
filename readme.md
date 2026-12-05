@@ -8,11 +8,11 @@ SlickStack is a free LEMP stack automation script written in Bash designed to en
 
 ## Thank you to our sponsors!
 
-[**Become a sponsor**](https://github.com/sponsors/jessuppi) and receive access to our **#perma-lounge** channel on Discord. Your donations and public displays of support for SlickStack are what keep this project going. Thank you very much!
+[**Become a sponsor**](https://github.com/sponsors/jessuppi) and help keep SlickStack free, open source, and actively maintained. Every donation makes a difference, regardless of the amount. Sponsors also receive access to our **#perma-lounge** channel on Discord.
 
-&nbsp;
+Past and present sponsors: [alexbohariuc](https://github.com/alexbohariuc), [backamblock](https://github.com/backamblock), [chelovek07](https://github.com/chelovek07), [damiafaw](https://github.com/damiafaw), [fmelo307](https://github.com/fmelo307), [gingibash](https://github.com/gingibash), [hamzah](https://github.com/hamzah), [hargums](https://github.com/hargums), [HDBear](https://github.com/HDBear), [konkova](https://github.com/konkova), [Kurt-Milla](https://github.com/Kurt-Milla), [liwernyap](https://github.com/liwernyap), [maxalerator](https://github.com/maxalerator), [OSO Electric Equipment](https://github.com/Oso-Electric-Equipment), [politicalite](https://github.com/politicalite), [romfeo](https://github.com/romfeo), [strxno](https://github.com/strxno), [tamerziady](https://github.com/tamerziady), [trevplaig](https://github.com/trevplaig), [vivdev](https://github.com/vivdev), [vladbejenaru](https://github.com/vladbejenaru), [volneanschi](https://github.com/volneanschi).
 
-Our sponsors: [alexbohariuc](https://github.com/alexbohariuc), [backamblock](https://github.com/backamblock), [gingibash](https://github.com/gingibash), [hamzah](https://github.com/hamzah), [liwernyap](https://github.com/liwernyap), [OSO Electric Equipment](https://github.com/Oso-Electric-Equipment), [romfeo](https://github.com/romfeo), [strxno](https://github.com/strxno), [trevplaig](https://github.com/trevplaig), [vivdev](https://github.com/vivdev), [vladbejenaru](https://github.com/vladbejenaru), [volneanschi](https://github.com/volneanschi)
+Thank you also to our sponsors who have chosen to remain anonymous!
 
 ## Installation
 
