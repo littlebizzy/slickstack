@@ -288,7 +288,6 @@ Some current values are intentionally limited, transitional, or reserved for fut
 
 - `SS_APP` currently supports WordPress as the standard application.
 - `SS_LOCKDOWN` is marked as having limited functionality.
-- `WHITELABEL_BILLING_METHOD` is present but not currently supported.
 - Adminer-specific Nginx rate-limit variables are marked as not yet supported.
 - query-specific FastCGI cache options remain commented out.
 - `INTERVAL_SS_CLEAN_DATABASE` is marked as not functional.
